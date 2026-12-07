@@ -33,7 +33,7 @@ manifest:
   projects:
     - name: zmk
       remote: zmkfirmware
-      revision: 08a86e6690e06399334f8f52eca558ff12a09fbd # main (2026-11-30)
+      revision: 603bc3c75759ae59ead26d7e772f91157833a2e8 # main (2026-12-07)
       import: app/west.yml
 
     # ZMK modules
